@@ -1,4 +1,12 @@
+Instituto Tecnológico de Costa Rica
+Escuela de Ingeniería en Computación
+Electiva IC-8016
+
+Proyecto 1
 Diseño del Sitio
+Desarrollo del Sitio Web de una organización
+
+II Semestre 2016
 
 
 # a. Mapa del Sitio
@@ -13,5 +21,7 @@ Diseño del Sitio
 # d. Especificación de otros medios
 
 # e. Diseño de la BD
+Acontinuacion se presenta el diseño de la base usando un diagrama de mySql.
+![Diagrama del modelo](https://www.dropbox.com/home/WEb?preview=Modelo.png)
 
 # f. Análisis de usabilidad
