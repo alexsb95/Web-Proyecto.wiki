@@ -22,7 +22,7 @@ II Semestre 2016
 
 # e. Diseño de la BD
 Acontinuacion se presenta el diseño de la base usando un diagrama de mySql.
-![Diagrama del modelo](http://i.imgaur.com/FYC6Qhw.png)
+![Diagrama del modelo](www.i.imgaur.com/FYC6Qhw.png)
 
 
 # f. Análisis de usabilidad
