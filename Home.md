@@ -18,7 +18,9 @@ II Semestre 2016
 
 # c. Especificación de cada página
 De manera detallada veremos cada una de las páginas web del proyecto realizado para la organización de AIESEC.
-Paginas miembros de AIESEC
+
+##Paginas miembros de AIESEC
+
 Las páginas de los miembros que conforman la organización AIESEC son:
 
 ### 1. Página de Log in
@@ -37,7 +39,8 @@ Cada uno de los miembros de AIESEC contara con un perfil personal, con la inform
 Esta otra página será la encargada de poder modificar la información personal del miembro de AIESEC, con lo que se contara con espacios editables en la información.
 [![4.png](https://s17.postimg.org/fygfeiba7/image.png)](https://postimg.org/image/49cfqjkbf/)
 
-Paginas Usuarios
+##Paginas Usuarios
+
 Las páginas para usuarios comunes y que darán mayor uso a la página web son:
 
 ### 1. Página de ingreso
