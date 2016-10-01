@@ -86,6 +86,9 @@ Esta página será la que le muestre al usuario que se ha podido agendar con éx
 
 # d. Especificación de otros medios
 
+En cuanto a los recursos externos, la página requerirá la funcionalidad de cargar imágenes para las fotos de perfil de los ‘AIESECOS’. Al ser una página con un alcance no tan grande momentáneamente estas imágenes serán guardadas en una carpeta del servidor con el identificador del ‘AIESECO’ como nombre. 
+En caso de que la página se expanda se tendrá la posibilidad de cargar las imágenes desde servicios de BLOBS como los que ofrece Azure de Microsoft.
+
 # e. Diseño de la BD
 Acontinuacion se presenta el diseño de la base usando un diagrama de mySql.
 
