@@ -17,9 +17,8 @@ A continuación se presenta el mapa del sitio web a desarrollar:
 
 
 # b. Diseño Gráfico del sitio
-## b.1 Formato para las páginas
 
-## b.2 Estándares de Diseño
+## b.1 Estándares de Diseño
 
 
 El equipo de desarrollo del proyecto ha establecido ciertas normas que se deberán cumplir para el diseño de la página, por lo cual a continuación se encontrará la lista de esos estándares a cumplir una vez implementada la página.
