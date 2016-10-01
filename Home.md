@@ -49,7 +49,7 @@ Esta página será mostrada a los usuarios que quieran realizar una cita con un 
 
 ### 2. Citas
 Esta página mostrara un calendario de citas en el cual los usuarios que desean realizar la cita con un miembro de AIESEC solamente deben de elegir la hora y el día que se marcan como disponibles en el calendario,  a su vez esta página indicara cuales son los horarios no disponibles.
-![6.png](https://s3.postimg.org/kger5cdv7/image.png)](https://postimg.org/image/6mqegal9r/)
+[![6.png](https://s13.postimg.org/gw7zex2av/image.png)](https://postimg.org/image/ftxswdjhf/)
 
 ### 3. Mensaje de confirmación
 Esta página será la que le muestre al usuario que se ha podido agendar con éxito el horario establecido por el usuario. Además se mostrara información de importancia para el usuario, como el nombre, correo electrónico y número de teléfono del entrevistador (Miembro de AIESEC) y la fecha establecida de la entrevista.
@@ -66,34 +66,37 @@ Acontinuacion se presenta el diseño de la base usando un diagrama de mySql.
 
 Al definir usabilidad como "el grado en que un producto puede ser utilizado por usuarios específicos para lograr los objetivos específicos con efectividad, eficiencia y satisfacción en un contexto de uso". Por lo tanto podemos decir que las métricas de usabilidad son medidas precisas de calidad utilizadas para evaluar un sistema. Por lo tanto las pruebas que se realizaran deben incluir:
 
-Eficacia: La exactitud e integridad con la que los usuarios a lograr los objetivos especificados. Medidas de eficacia de usabilidad: La efectividad se refiere a la exactitud e integridad con la que los usuarios pueden lograr sus objetivos.
+#### Eficacia
+La exactitud e integridad con la que los usuarios a lograr los objetivos especificados. Medidas de eficacia de usabilidad: La efectividad se refiere a la exactitud e integridad con la que los usuarios pueden lograr sus objetivos.
 
 Las medidas establecidas son:
-•	Número de tareas que el usuario puede realizar en un cierto tiempo.
-•	El porcentaje de tareas completadas con éxito en el primer intento del usuario.
+*Número de tareas que el usuario puede realizar en un cierto tiempo.
+*El porcentaje de tareas completadas con éxito en el primer intento del usuario.
 El porcentaje de funciones relevantes utilizadas por un usuario en un cierto tiempo.
-•	El porcentaje de usuarios que fueron capaces de completar con éxito una tarea específica.
-•	El porcentaje de usuarios que pueden llevar a cabo alguna tarea clave sin necesidad de leer algún tipo de manual o tener algún tipo de guía.
-•	El número de errores encontrados en un cierto tiempo.
+*El porcentaje de usuarios que fueron capaces de completar con éxito una tarea específica.
+*El porcentaje de usuarios que pueden llevar a cabo alguna tarea clave sin necesidad de leer algún tipo de manual o tener algún tipo de guía.
+*El número de errores encontrados en un cierto tiempo.
 
 
-Eficiencia: Son los recursos gastados en relación con la exactitud e integridad con la que los usuarios pueden llegar a lograr los objetivos. Medidas de eficiencia de usabilidad: La eficiencia se refiere a la cantidad de esfuerzo que los usuarios necesitan para poder alcanzar una meta establecida.
-
-Las medidas establecidas son:
-•	El tiempo que dura un usuario para ejecutar un conjunto particular de instrucciones.
-•	El tiempo empleado por el usuario en el primer intento de uso de una tarea específica.
-•	El tiempo que se duró para poder realizar una tarea determinada; 
-•	El tiempo que se duró para poder realizar una tarea específica en comparación con un experto.
-•	El tiempo que se duró para poder alcanzar el rendimiento de expertos.
-•	El número de clicks que se necesitaron para lograr alguna tarea.
-•	Número de iconos recordados después de la finalización de la tarea.
-•	El tiempo dedicado en volver a aprender las funciones.
-
-	Satisfacción: La comodidad y la aceptabilidad de uso. La satisfacción hace referencia a cómo los usuarios se sientan sobre el sistema.
+#### Eficiencia
+Son los recursos gastados en relación con la exactitud e integridad con la que los usuarios pueden llegar a lograr los objetivos. Medidas de eficiencia de usabilidad: La eficiencia se refiere a la cantidad de esfuerzo que los usuarios necesitan para poder alcanzar una meta establecida.
 
 Las medidas establecidas son:
-•	Porcentaje de los clientes que califican el producto como "más satisfactorio" que un producto anterior.
-•	El cambio de uso voluntario de un usuario.
-•	El porcentaje de clientes que se sienten "en control" o que dicen ser ya expertos del producto.
-•	Porcentaje de clientes que se lo recomendaría a un amigo después de su uso en un cierto tiempo.
+*El tiempo que dura un usuario para ejecutar un conjunto particular de instrucciones.
+*El tiempo empleado por el usuario en el primer intento de uso de una tarea específica.
+*El tiempo que se duró para poder realizar una tarea determinada; 
+*El tiempo que se duró para poder realizar una tarea específica en comparación con un experto.
+*El tiempo que se duró para poder alcanzar el rendimiento de expertos.
+*El número de clicks que se necesitaron para lograr alguna tarea.
+*Número de iconos recordados después de la finalización de la tarea.
+*El tiempo dedicado en volver a aprender las funciones.
+
+#### Satisfacción
+La comodidad y la aceptabilidad de uso. La satisfacción hace referencia a cómo los usuarios se sientan sobre el sistema.
+
+Las medidas establecidas son:
+*Porcentaje de los clientes que califican el producto como "más satisfactorio" que un producto anterior.
+*El cambio de uso voluntario de un usuario.
+*El porcentaje de clientes que se sienten "en control" o que dicen ser ya expertos del producto.
+*Porcentaje de clientes que se lo recomendaría a un amigo después de su uso en un cierto tiempo.
 
