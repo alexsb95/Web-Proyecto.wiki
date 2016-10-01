@@ -17,6 +17,10 @@ II Semestre 2016
 ## b.2 Estándares de Diseño
 
 # c. Especificación de cada página
+De manera detallada veremos cada una de las páginas web del proyecto realizado para la organización de AIESEC.
+Paginas miembros de AIESEC
+Las páginas de los miembros que conforman la organización AIESEC son:
+![](http://imgur.com/a/WwgvH)
 
 # d. Especificación de otros medios
 
