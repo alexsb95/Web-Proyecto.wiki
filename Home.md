@@ -19,16 +19,24 @@ II Semestre 2016
 
 El equipo de desarrollo del proyecto ha establecido ciertas normas que se deberán cumplir para el diseño de la página, por lo cual a continuación se encontrará la lista de esos estándares a cumplir una vez implementada la página.
 
-* #### Cumplimiento de requerimientos: 
-La página deberá cumplir con todas las funciones que los requerimientos demandan correctamente.
+* Cumplimiento de requerimientos: La página deberá cumplir con todas las funciones que los requerimientos demandan correctamente.
+
 * Interfaz adecuada: En el caso de la interfaz deberá ser amigable con el usuario, esto para que la experiencia de uso sea la mejor.
+
 * HTML + CSS: Para desarrollo del sitio web, se estará utilizando HTML acompañado de CSS en la parte de diseño del sitio. 
+
 * Navegabilidad de la página: Se espera que la la fluidez del sitio web al cargar las páginas sea a la óptima para brindar una experiencia de uso agradable con el usuario.
+
 * Variedad de buscadores: Se espera que el sitio web no tenga problema alguno para poder cargar en los distintos buscadores que los usuarios tienen a disposición, esto con el fin de que no intervenga en la experiencia y se accesible a muchos usuarios.
+
 * Accesible a tecnologías: Se espera que el sitio esté habilitado para la gran cantidad de aparatos electrónicos donde se pueda realizar una búsqueda en la web, y este tenga el mismo rendimiento
+
 * Idioma: Al ser de uso interno en el país, el sitio web será desarrollado en Español.
+
 * Experiencia del Usuario: La sencillez del sistema será fundamental para la experiencia del usuario, pues el sitio deberá ser práctico para todas las personas.
+
 * Peso de las páginas: Para el desarrollo de las diferentes páginas del sitio web se espera que el peso de estas, sea el adecuado y no instruya en la experiencia del usuario. Por lo que el uso de archivos audiovisuales será mesurado para el sitio.
+
 * Mapa de Sitio: Se espera que la navegación en el sitio sea sencillo tanto para el usuario como para los administradores, esto se verá reflejado en el rendimiento del sitio y en la experiencia del usuario.
 
 
