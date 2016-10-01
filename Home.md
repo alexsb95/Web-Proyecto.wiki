@@ -20,7 +20,7 @@ II Semestre 2016
 De manera detallada veremos cada una de las páginas web del proyecto realizado para la organización de AIESEC.
 Paginas miembros de AIESEC
 Las páginas de los miembros que conforman la organización AIESEC son:
-![](http://imgur.com/p3NcnED)
+[![1.png](https://s3.postimg.org/smdr6xcvn/image.png)](https://postimg.org/image/5xok7cvhr/)
 
 # d. Especificación de otros medios
 
