@@ -19,7 +19,8 @@ II Semestre 2016
 
 El equipo de desarrollo del proyecto ha establecido ciertas normas que se deberán cumplir para el diseño de la página, por lo cual a continuación se encontrará la lista de esos estándares a cumplir una vez implementada la página.
 
-* Cumplimiento de requerimientos: La página deberá cumplir con todas las funciones que los requerimientos demandan correctamente.
+* #### Cumplimiento de requerimientos: 
+La página deberá cumplir con todas las funciones que los requerimientos demandan correctamente.
 * Interfaz adecuada: En el caso de la interfaz deberá ser amigable con el usuario, esto para que la experiencia de uso sea la mejor.
 * HTML + CSS: Para desarrollo del sitio web, se estará utilizando HTML acompañado de CSS en la parte de diseño del sitio. 
 * Navegabilidad de la página: Se espera que la la fluidez del sitio web al cargar las páginas sea a la óptima para brindar una experiencia de uso agradable con el usuario.
