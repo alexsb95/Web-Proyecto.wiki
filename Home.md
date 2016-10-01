@@ -11,6 +11,11 @@ II Semestre 2016
 
 # a. Mapa del Sitio
 
+A continuación se presenta el mapa del sitio web a desarrollar:
+
+![Mapa del Sitio](https://s5.postimg.org/az6gmnj13/Sitemap.jpg)
+
+
 # b. Diseño Gráfico del sitio
 ## b.1 Formato para las páginas
 
@@ -83,7 +88,8 @@ Esta página será la que le muestre al usuario que se ha podido agendar con éx
 
 # e. Diseño de la BD
 Acontinuacion se presenta el diseño de la base usando un diagrama de mySql.
-![Diagrama del modelo](http://i.imgur.com/FYC6Qhw.png)
+
+![Diagrama de Modelo](https://s5.postimg.org/pjs4v83dj/Modelo.png)
 
 
 # f. Análisis de usabilidad
