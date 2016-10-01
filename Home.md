@@ -71,17 +71,17 @@ La exactitud e integridad con la que los usuarios a lograr los objetivos especif
 
 Las medidas establecidas son:
 
-*Número de tareas que el usuario puede realizar en un cierto tiempo.
+* Número de tareas que el usuario puede realizar en un cierto tiempo.
 
-*El porcentaje de tareas completadas con éxito en el primer intento del usuario.
+* El porcentaje de tareas completadas con éxito en el primer intento del usuario.
 
-El porcentaje de funciones relevantes utilizadas por un usuario en un cierto tiempo.
+* El porcentaje de funciones relevantes utilizadas por un usuario en un cierto tiempo.
 
-*El porcentaje de usuarios que fueron capaces de completar con éxito una tarea específica.
+* El porcentaje de usuarios que fueron capaces de completar con éxito una tarea específica.
 
-*El porcentaje de usuarios que pueden llevar a cabo alguna tarea clave sin necesidad de leer algún tipo de manual o tener algún tipo de guía.
+* El porcentaje de usuarios que pueden llevar a cabo alguna tarea clave sin necesidad de leer algún tipo de manual o tener algún tipo de guía.
 
-*El número de errores encontrados en un cierto tiempo.
+* El número de errores encontrados en un cierto tiempo.
 
 
 #### Eficiencia
@@ -89,32 +89,32 @@ Son los recursos gastados en relación con la exactitud e integridad con la que 
 
 Las medidas establecidas son:
 
-*El tiempo que dura un usuario para ejecutar un conjunto particular de instrucciones.
+* El tiempo que dura un usuario para ejecutar un conjunto particular de instrucciones.
 
-*El tiempo empleado por el usuario en el primer intento de uso de una tarea específica.
+* El tiempo empleado por el usuario en el primer intento de uso de una tarea específica.
 
-*El tiempo que se duró para poder realizar una tarea determinada.
+* El tiempo que se duró para poder realizar una tarea determinada.
 
-*El tiempo que se duró para poder realizar una tarea específica en comparación con un experto.
+* El tiempo que se duró para poder realizar una tarea específica en comparación con un experto.
 
-*El tiempo que se duró para poder alcanzar el rendimiento de expertos.
+* El tiempo que se duró para poder alcanzar el rendimiento de expertos.
 
-*El número de clicks que se necesitaron para lograr alguna tarea.
+* El número de clicks que se necesitaron para lograr alguna tarea.
 
-*Número de iconos recordados después de la finalización de la tarea.
+* Número de iconos recordados después de la finalización de la tarea.
 
-*El tiempo dedicado en volver a aprender las funciones.
+* El tiempo dedicado en volver a aprender las funciones.
 
 #### Satisfacción
 La comodidad y la aceptabilidad de uso. La satisfacción hace referencia a cómo los usuarios se sientan sobre el sistema.
 
 Las medidas establecidas son:
+ 
++ Porcentaje de los clientes que califican el producto como "más satisfactorio" que un producto anterior.
 
-+Porcentaje de los clientes que califican el producto como "más satisfactorio" que un producto anterior.
++ El cambio de uso voluntario de un usuario.
 
-+El cambio de uso voluntario de un usuario.
++ El porcentaje de clientes que se sienten "en control" o que dicen ser ya expertos del producto.
 
-+El porcentaje de clientes que se sienten "en control" o que dicen ser ya expertos del producto.
-
-+Porcentaje de clientes que se lo recomendaría a un amigo después de su uso en un cierto tiempo.
++ Porcentaje de clientes que se lo recomendaría a un amigo después de su uso en un cierto tiempo.
 
